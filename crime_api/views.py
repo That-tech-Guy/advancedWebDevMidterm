@@ -161,7 +161,7 @@ def home(request):
                             <li>Dataset size: <code>8,000 records</code></li>
                             <li>Admin site: <a href="/admin/">/admin/</a></li>
                             <li>Admin username: <code>admin</code></li>
-                            <li>Admin password: check the README file </li>
+                            <li>Admin password:  <code>adminuser123</code> </li>
                         </ul>
                     </div>
 
